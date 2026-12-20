@@ -6,7 +6,9 @@ service cloud.firestore {
   match /databases/{database}/documents {
     // 許可リスト（UID）。書き方の例：request.auth.uid in ['UID1', 'UID2']
     function allowed() {
-      return request.auth != null && request.auth.uid in [];
+      return request.auth != null && request.auth.uid in [
+        'd9FBP5s9RlgFYaY2nO1j4RM3m3m1' // メイン（2026-12-20）
+      ];
     }
     match /users/{uid} {
       allow read, write: if allowed() && request.auth.uid == uid;

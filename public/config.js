@@ -11,4 +11,4 @@ export const firebaseConfig = local ? null : await (await fetch('/__/firebase/in
 // 集めた新着の置き場（GitHub）。手元では、手元のファイルを読む。
 export const DATA_URL = local
   ? '../data/articles.json'
-  : 'https://raw.githubusercontent.com/shibata6anatomy/rss-feeder/main/data/articles.json';
+  : 'https://raw.githubusercontent.com/shibata6anatomy/RSSFeeder/main/data/articles.json';
