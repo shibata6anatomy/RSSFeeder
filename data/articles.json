@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-20T10:10:40.596Z",
-  "feeds": [{"id":"dc7c1ece","name":"AASJ 論文ウォッチ","url":"https://aasj.jp/category/news/watch/feed","ok":false,"error":"HTTP 415"}],
+  "updated": "2026-12-20T15:42:05.965Z",
+  "feeds": [{"id":"dc7c1ece","name":"AASJ 論文ウォッチ","url":"https://aasj.jp/category/news/watch/feed","ok":true}],
   "articles": [
-    {"id":"effb9c7bab40","feed":"dc7c1ece","title":"12月20日 SARS-CoV-2コロナウイルスのスパイクはT細胞のB細胞との相互作用をブロックする（12月16日 Science Translatioal Medicine掲載論文","link":"https://aasj.jp/news/watch/30175","date":"2026-12-20T01:11:32.000Z"},
+    {"id":"effb9c7bab40","feed":"dc7c1ece","title":"12月20日 SARS-CoV-2コロナウイルスのスパイクはT細胞とB細胞との相互作用をブロックする（12月16日 Science Translatioal Medicine 掲載論文）","link":"https://aasj.jp/news/watch/30175","date":"2026-12-20T01:11:32.000Z"},
     {"id":"a44deb8bad32","feed":"dc7c1ece","title":"12月19日 医者泣かせの遺伝的肥満の発見（12月14日Cell オンライン掲載論文）","link":"https://aasj.jp/news/watch/30169","date":"2026-12-19T00:58:44.000Z"},
     {"id":"251ddf2cc113","feed":"dc7c1ece","title":"12月18日 神経刺激により誘導される遺伝子発現をヒトとチンパンジーで比較する（12月16日 Nature オンライン掲載論文）","link":"https://aasj.jp/news/watch/30163","date":"2026-12-18T01:18:29.000Z"},
     {"id":"6226a6b97711","feed":"dc7c1ece","title":"12月17日 殺さないCAR-T (12月7日 Cell オンライン掲載論文）","link":"https://aasj.jp/news/watch/30157","date":"2026-12-16T20:09:20.000Z"},
