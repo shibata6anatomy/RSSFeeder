@@ -1,7 +1,8 @@
 {
-  "updated": "2026-12-20T20:06:59.208Z",
-  "feeds": [{"id":"dc7c1ece","name":"AASJ 論文ウォッチ","url":"https://aasj.jp/category/news/watch/feed","ok":false,"error":"HTTP 415"}],
+  "updated": "2026-12-20T23:36:00.249Z",
+  "feeds": [{"id":"dc7c1ece","name":"AASJ 論文ウォッチ","url":"https://aasj.jp/category/news/watch/feed","ok":true}],
   "articles": [
+    {"id":"506a2504649f","feed":"dc7c1ece","title":"12月21日 老化細胞をPETで検出できるか？（12月18日Cellオンライン掲載論文）","link":"https://aasj.jp/news/watch/30181","date":"2026-12-20T21:55:40.000Z"},
     {"id":"effb9c7bab40","feed":"dc7c1ece","title":"12月20日 SARS-CoV-2コロナウイルスのスパイクはT細胞とB細胞との相互作用をブロックする（12月16日 Science Translatioal Medicine 掲載論文）","link":"https://aasj.jp/news/watch/30175","date":"2026-12-20T01:11:32.000Z"},
     {"id":"a44deb8bad32","feed":"dc7c1ece","title":"12月19日 医者泣かせの遺伝的肥満の発見（12月14日Cell オンライン掲載論文）","link":"https://aasj.jp/news/watch/30169","date":"2026-12-19T00:58:44.000Z"},
     {"id":"251ddf2cc113","feed":"dc7c1ece","title":"12月18日 神経刺激により誘導される遺伝子発現をヒトとチンパンジーで比較する（12月16日 Nature オンライン掲載論文）","link":"https://aasj.jp/news/watch/30163","date":"2026-12-18T01:18:29.000Z"},
