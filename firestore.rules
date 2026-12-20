@@ -1,0 +1,15 @@
+rules_version = '2';
+// 置くのは既読の印だけ（users/自分の UID）。自分の分を、許可リストの人だけが読み書きできる。
+// 許可リストは UID で書く（このファイルは GitHub で公開されるので、メールアドレスは書かない）。
+// 初めてログインすると、画面に UID が出る。それを足して `firebase deploy --only firestore:rules`。
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // 許可リスト（UID）。書き方の例：request.auth.uid in ['UID1', 'UID2']
+    function allowed() {
+      return request.auth != null && request.auth.uid in [];
+    }
+    match /users/{uid} {
+      allow read, write: if allowed() && request.auth.uid == uid;
+    }
+  }
+}

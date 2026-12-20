@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>RSS フィーダー</title>
+  <meta name="theme-color" content="#F4F1EC">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="RSS">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon-192.png">
+  <link rel="apple-touch-icon" href="icon-180.png">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <div id="app">
+    <header>
+      <div class="bar">
+        <h1>新着 <span id="count"></span></h1>
+        <button id="reload" class="plain">更新</button>
+      </div>
+      <div class="bar">
+        <select id="site" aria-label="サイト"></select>
+        <label class="check"><input type="checkbox" id="unreadOnly"> 未読だけ</label>
+      </div>
+    </header>
+    <main id="list"><p class="empty">読み込み中…</p></main>
+    <footer>
+      <button id="markAll" class="primary" hidden>すべて既読にする</button>
+      <p id="status"></p>
+      <p><span id="account"></span> <button id="logout" class="link" hidden>ログアウト</button></p>
+    </footer>
+  </div>
+  <div id="gate" class="gate" hidden>
+    <h1>RSS フィーダー</h1>
+    <p id="gateText"></p>
+    <button id="loginBtn" class="primary">Google でログイン</button>
+    <button id="gateLogout" class="plain" hidden>ログアウト</button>
+  </div>
+</body>
+</html>

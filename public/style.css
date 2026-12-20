@@ -1,0 +1,33 @@
+/* 色と字はデザインガイド「共通」（砂と藍）。藍は「すべて既読にする」とログインのボタンだけ */
+:root { --sand: #F4F1EC; --ink: #2C3033; --gray: #666B6E; --indigo: #3E5C76; --line: #DFDCD6; }
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--sand); color: var(--ink); font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", sans-serif; line-height: 1.6; }
+[hidden] { display: none !important; }
+header, main, footer, .gate { max-width: 720px; margin: 0 auto; padding-left: 20px; padding-right: 20px; }
+
+header { position: sticky; top: 0; z-index: 1; background: var(--sand); padding-top: calc(12px + env(safe-area-inset-top)); padding-bottom: 8px; border-bottom: 1px solid var(--line); }
+.bar { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin: 4px 0; }
+h1 { margin: 0; font-size: 22px; font-weight: 700; }
+select { font: inherit; font-size: 15px; color: var(--ink); background: transparent; border: 1px solid var(--line); border-radius: 8px; padding: 6px 8px; max-width: 65%; }
+.check { display: flex; align-items: center; gap: 6px; font-size: 15px; white-space: nowrap; }
+.check input { width: 18px; height: 18px; margin: 0; accent-color: var(--ink); } /* 藍を増やさない */
+
+h2 { margin: 28px 0 0; font-size: 14px; font-weight: 700; color: var(--gray); }
+ul { list-style: none; margin: 0; padding: 0; }
+li { padding: 14px 0; border-bottom: 1px solid var(--line); }
+.title { display: block; color: var(--ink); text-decoration: none; font-size: 17px; font-weight: 700; overflow-wrap: anywhere; }
+li.read .title { color: var(--gray); font-weight: 400; }
+.meta { margin-top: 4px; font-size: 13px; color: var(--gray); }
+.empty { margin: 48px 0; color: var(--gray); }
+
+button { font: inherit; cursor: pointer; }
+.primary { background: var(--indigo); color: #fff; border: 0; border-radius: 10px; padding: 12px 20px; font-size: 16px; font-weight: 700; }
+.plain { background: transparent; color: var(--ink); border: 1px solid var(--line); border-radius: 8px; padding: 6px 14px; font-size: 15px; }
+.link { background: none; border: 0; padding: 0; color: var(--gray); text-decoration: underline; font-size: 13px; }
+
+footer { padding-top: 28px; padding-bottom: calc(40px + env(safe-area-inset-bottom)); font-size: 13px; color: var(--gray); }
+#status { white-space: pre-line; }
+.gate { padding-top: calc(80px + env(safe-area-inset-top)); }
+.gate p { color: var(--gray); }
+.gate button { margin-top: 12px; }

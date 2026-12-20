@@ -1,0 +1,16 @@
+{
+  "updated": "2026-12-20T03:26:53.777Z",
+  "feeds": [{"id":"dc7c1ece","name":"AASJ 論文ウォッチ","url":"https://aasj.jp/category/news/watch/feed","ok":true}],
+  "articles": [
+    {"id":"effb9c7bab40","feed":"dc7c1ece","title":"12月20日 SARS-CoV-2コロナウイルスのスパイクはT細胞のB細胞との相互作用をブロックする（12月16日 Science Translatioal Medicine掲載論文","link":"https://aasj.jp/news/watch/30175","date":"2026-12-20T01:11:32.000Z"},
+    {"id":"a44deb8bad32","feed":"dc7c1ece","title":"12月19日 医者泣かせの遺伝的肥満の発見（12月14日Cell オンライン掲載論文）","link":"https://aasj.jp/news/watch/30169","date":"2026-12-19T00:58:44.000Z"},
+    {"id":"251ddf2cc113","feed":"dc7c1ece","title":"12月18日 神経刺激により誘導される遺伝子発現をヒトとチンパンジーで比較する（12月16日 Nature オンライン掲載論文）","link":"https://aasj.jp/news/watch/30163","date":"2026-12-18T01:18:29.000Z"},
+    {"id":"6226a6b97711","feed":"dc7c1ece","title":"12月17日 殺さないCAR-T (12月7日 Cell オンライン掲載論文）","link":"https://aasj.jp/news/watch/30157","date":"2026-12-16T20:09:20.000Z"},
+    {"id":"215f129c7098","feed":"dc7c1ece","title":"12月16日 生理学的にALS進行を遅らせる可能性（12月9日 Science Translational Medicine 掲載論文）","link":"https://aasj.jp/news/watch/30153","date":"2026-12-16T01:12:31.000Z"},
+    {"id":"6e6d053b940a","feed":"dc7c1ece","title":"12月15日 不確定肺結節は治療標的になる（12月10日 Nature Medicine オンライン掲載論文）","link":"https://aasj.jp/news/watch/30149","date":"2026-12-15T01:19:44.000Z"},
+    {"id":"c099dd5971d8","feed":"dc7c1ece","title":"12月14日 オンコパネルをトークン化する（12月10日 Cell オンライン掲載論文）","link":"https://aasj.jp/news/watch/30145","date":"2026-12-14T00:42:37.000Z"},
+    {"id":"578db65b275e","feed":"dc7c1ece","title":"12月13日 人類誕生初期の生活を知る（12月9日 Nature オンライン掲載論文）","link":"https://aasj.jp/news/watch/30138","date":"2026-12-13T01:31:58.000Z"},
+    {"id":"c7eeba4b8139","feed":"dc7c1ece","title":"12月12日 完全なmTORオパチー治療を求めて（12月10日 Science 掲載論文）","link":"https://aasj.jp/news/watch/30134","date":"2026-12-11T23:02:23.000Z"},
+    {"id":"b295ec529aa5","feed":"dc7c1ece","title":"12月11日 タンパク質進化を再現できる新しい方法（12月2日 Nature オンライン掲載論文）","link":"https://aasj.jp/news/watch/30128","date":"2026-12-10T22:57:03.000Z"}
+  ]
+}
